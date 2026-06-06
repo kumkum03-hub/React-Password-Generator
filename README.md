@@ -1,16 +1,76 @@
-# React + Vite
+# React Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-Frontend-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-Styling-06B6D4)
+![Vite](https://img.shields.io/badge/Vite-Build_Tool-purple)
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Project](https://react-password-generator-82b4utgan-kumkum03-hubs-projects.vercel.app)
 
-## React Compiler
+##  Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Password Generator is a frontend application built using React that generates secure random passwords based on user-selected criteria.
 
-## Expanding the ESLint configuration
+Users can customize password length, choose whether to include numbers and special characters, and instantly copy generated passwords to the clipboard.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was built to practice React Hooks, state management, browser APIs, and component-based development.
+
+---
+
+##  Features
+
+- Generate random secure passwords
+- Adjustable password length
+- Include numbers option
+- Include special characters option
+- One-click copy to clipboard
+- Real-time password generation
+- Responsive user interface
+
+---
+
+## Tech Stack
+
+- React
+- JavaScript (ES6+)
+- Tailwind CSS
+- Vite
+- Clipboard API
+
+---
+
+##  React Concepts Demonstrated
+
+### State Management
+
+- useState
+- Controlled Inputs
+- Dynamic UI Updates
+
+### React Hooks
+
+- useEffect
+- useCallback
+- useRef
+
+### Browser APIs
+
+- Clipboard API
+
+---
+
+##  Application Flow
+
+1. User selects the desired password length.
+2. User chooses whether to include numbers.
+3. User chooses whether to include special characters.
+4. Password is generated automatically based on selected options.
+5. User can copy the generated password with a single click.
+
+---
+
+##  Author
+
+**Kumkum Kamthan**
